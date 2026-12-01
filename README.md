@@ -16,10 +16,16 @@ The docs and repo housekeeping (like this README) don't count toward the rule. T
 
 ## Running the solutions
 
-You'll need Python 3. Each day's solution reads its puzzle input from a text file. Advent of Code [asks people not to share their inputs](https://adventofcode.com/2026/about), so `*.txt` files are gitignored. Log in to the site, grab your own input for a given day, and save it next to that day's solution.
+You'll need Python 3. Each day is one script, `dayNN.py`, that reads `dayNN.txt` from the repo root and prints the answers to both parts. [`utils.py`](utils.py) holds the shared input reader.
+
+Advent of Code [asks people not to share their inputs](https://adventofcode.com/2026/about), so `*.txt` files are gitignored. Log in, download your input for a day, save it as `dayNN.txt`, and run the script from the repo root:
+
+```
+python day01.py
+```
 
 ## Progress
 
 | Day | Part 1 | Part 2 | Notes |
 |-----|:------:|:------:|-------|
-| 1   |        |        |       |
+| [1](day01.py) | ⭐ | ⭐ | Easier than most Day 1s, if I remember right. Things scale fast, so I'll take the easy start. |
