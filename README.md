@@ -12,7 +12,7 @@ The docs and repo housekeeping (like this README) don't count toward the rule. T
 
 ## About Advent of Code
 
-[Advent of Code](https://adventofcode.com/) is an annual set of programming puzzles that unlock one per day in December. [Eric Wastl](https://was.tl/) builds and runs it. Each puzzle has 2 parts, and the second part usually twists the first in a way that punishes shortcuts. If you like the event, consider [supporting it](https://adventofcode.com/2026/support).
+[Advent of Code](https://adventofcode.com/) is an annual set of programming puzzles that unlock one per day from December 1 through 12. [Eric Wastl](https://was.tl/) builds and runs it. Each puzzle has 2 parts, and the second part usually twists the first in a way that punishes shortcuts. If you like the event, consider [supporting it](https://adventofcode.com/2026/support).
 
 ## Running the solutions
 
