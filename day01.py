@@ -1,24 +1,18 @@
-import utils
+import utils, math
 from collections import Counter
 
-def part_one(contents):
-    cnts = Counter()
-    for num in contents:
-        cnts[int(num)] += 1
 
-    results = sorted(cnts.items(), key=lambda x: x[1], reverse=True)[:3]
-    ids = [x[0] for x in results]
-    return ids[0] * ids[1] * ids[2]
+def part_one(contents):
+    cnts = Counter([int(num) for num in contents])
+
+    results = cnts.most_common(3) # thanks for the reminder @shafe123
+    return math.prod([x[0] for x in results])
 
 
 def part_two(contents):
-    cnts = Counter()
-    for num in contents:
-        cnts[int(num)] += 1
-
-    results = sorted(cnts.items(), key=lambda x: x[1], reverse=True)[-3:]
-    ids = [x[0] for x in results]
-    return ids[0] * ids[1] * ids[2]
+    cnts = Counter([int(num) for num in contents])
+    results = cnts.most_common()[-3:]
+    return math.prod([x[0] for x in results])
 
 
 contents = utils.get_contents('day01.txt')
