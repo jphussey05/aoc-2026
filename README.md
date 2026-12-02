@@ -16,9 +16,11 @@ The docs and repo housekeeping (like this README) don't count toward the rule. T
 
 ## Running the solutions
 
-You'll need Python 3. Each day is one script, `dayNN.py`, that reads `dayNN.txt` from the repo root and prints the answers to both parts. [`utils.py`](utils.py) holds the shared input reader.
+You'll need Python 3. Each day is one script, `dayNN.py`, that prints the answers to both parts. [`utils.py`](utils.py) holds the shared input reader, which loads files from a `data/` folder.
 
-Advent of Code [asks people not to share their inputs](https://adventofcode.com/2026/about), so `*.txt` files are gitignored. Log in, download your input for a day, save it as `dayNN.txt`, and run the script from the repo root:
+Each script runs against the puzzle's example input, `data/dayNN_sample.txt`, by default, so I can check my logic against the answer the puzzle gives. Passing `sample=False` to `get_contents` switches to the real input, `data/dayNN.txt`.
+
+Advent of Code [asks people not to share their inputs](https://adventofcode.com/2026/about), so `data/` is gitignored. To run a day yourself, log in, save your input and the puzzle's example into `data/`, and run the script from the repo root:
 
 ```
 python day01.py
