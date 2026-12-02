@@ -1,4 +1,5 @@
-def get_contents(filename):
+def get_contents(day:int, sample=True):
+    filename = f'day{day:02}.txt' if not sample else f'day{day:02}_sample.txt'
     with open(filename) as fin:
         contents = [line.strip() for line in fin]
 

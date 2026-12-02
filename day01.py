@@ -15,6 +15,6 @@ def part_two(contents):
     return math.prod([x[0] for x in results])
 
 
-contents = utils.get_contents('day01.txt')
+contents = utils.get_contents(1)
 print(part_one(contents))
 print(part_two(contents))
